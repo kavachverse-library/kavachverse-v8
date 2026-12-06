@@ -9,6 +9,7 @@ Jungle Mein Bhi Kavach Saath
 © Satish Puthran — 6 Dec 2026 — Mumbai, India
 Concept & Blueprint: Satish Puthran
 Logo Design: © Munazza Khan — Designed for KavachVerse
+
 This work is Original. Created by Satish Puthran.
 
 All Rights Reserved. Do Not Copy, Do Not Reproduce, Do Not Use Without Written Permission.
