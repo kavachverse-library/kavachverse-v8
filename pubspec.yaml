@@ -1,0 +1,22 @@
+name: kavachverse_v8
+description: KavachVerse V8.0 Ultimate - Har Yatra Surakshit
+version: 8.0.0+8
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.16.0
+  google_sign_in: ^6.2.1
+  cloud_firestore: ^4.13.0
+  audioplayers: ^6.0.0
+  flutter_compass: ^0.7.0
+  torch_light: ^1.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/police_siren.mp3
